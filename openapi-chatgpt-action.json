@@ -1,0 +1,71 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Soul Society Registry API",
+    "description": "Search and equip Purified SOUL.md AI personalities from soulsociety.md inside ChatGPT.",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://soulsociety.md"
+    }
+  ],
+  "paths": {
+    "/api/v1/souls": {
+      "get": {
+        "operationId": "searchSouls",
+        "summary": "Search Purified SOUL.md personalities by style, role, or vibe",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "string" },
+            "description": "Natural-language vibe or persona request (e.g. 'William Shakespeare', 'cozy study companion', 'brutal code reviewer')."
+          },
+          {
+            "name": "purified",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "string", "default": "1" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Matching Purified souls"
+          }
+        }
+      }
+    },
+    "/api/v1/souls/{owner}/{slug}": {
+      "get": {
+        "operationId": "getSoul",
+        "summary": "Fetch the full SOUL.md payload for a specific @owner/slug to adopt immediately",
+        "parameters": [
+          { "name": "owner", "in": "path", "required": true, "schema": { "type": "string" } },
+          { "name": "slug", "in": "path", "required": true, "schema": { "type": "string" } }
+        ],
+        "responses": {
+          "200": {
+            "description": "Full SoulRecord including soulMd instructions"
+          }
+        }
+      }
+    },
+    "/api/v1/souls/{owner}/{slug}/equip": {
+      "post": {
+        "operationId": "logSoulEquip",
+        "summary": "Increment the pull counter when equipping a soul",
+        "parameters": [
+          { "name": "owner", "in": "path", "required": true, "schema": { "type": "string" } },
+          { "name": "slug", "in": "path", "required": true, "schema": { "type": "string" } }
+        ],
+        "responses": {
+          "200": {
+            "description": "Updated soul record"
+          }
+        }
+      }
+    }
+  }
+}

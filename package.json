@@ -1,0 +1,37 @@
+{
+  "name": "soul-society",
+  "version": "0.1.0",
+  "description": "Official CLI & MCP connector for soulsociety.md — equip Purified SOUL.md personalities in Claude, Cursor, Windsurf, Antigravity, OpenClaw & ChatGPT.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "soul-society": "./bin/soul-society.mjs"
+  },
+  "files": [
+    "bin/",
+    "openapi-chatgpt-action.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "soul-md",
+    "soulsociety",
+    "mcp",
+    "chatgpt",
+    "claude",
+    "gemini",
+    "cursor",
+    "windsurf",
+    "openclaw",
+    "ai-persona",
+    "system-prompt"
+  ],
+  "homepage": "https://soulsociety.md",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/soulsociety-md/soul-society"
+  }
+}
