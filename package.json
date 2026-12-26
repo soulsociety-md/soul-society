@@ -1,7 +1,7 @@
 {
   "name": "soul-society",
-  "version": "0.1.0",
-  "description": "Official CLI & MCP connector for soulsociety.md — equip Purified SOUL.md personalities in Claude, Cursor, Windsurf, Antigravity, OpenClaw & ChatGPT.",
+  "version": "0.1.1",
+  "description": "Change how ChatGPT, Claude, Gemini & Cursor speak in 1 click. Official CLI & MCP connector for soulsociety.md (230+ free SOUL.md AI personalities & speaking styles).",
   "license": "MIT",
   "type": "module",
   "bin": {
@@ -20,13 +20,18 @@
     "soul-md",
     "soulsociety",
     "mcp",
+    "mcp-server",
     "chatgpt",
+    "chatgpt-personality",
+    "change-chatgpt-tone",
+    "custom-instructions",
     "claude",
     "gemini",
     "cursor",
     "windsurf",
     "openclaw",
     "ai-persona",
+    "ai-personalities",
     "system-prompt"
   ],
   "homepage": "https://soulsociety.md",
